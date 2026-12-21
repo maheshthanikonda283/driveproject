@@ -1,0 +1,10 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+server/data/
+data/
+.vercel/
+.env
+.env.local
+*.log
